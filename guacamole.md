@@ -1,4 +1,4 @@
-# Guacaomole
+# Guacamole
 ## Ingredients
 * Avocado
 * Salt
